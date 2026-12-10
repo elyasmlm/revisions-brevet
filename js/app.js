@@ -37,6 +37,15 @@ function chargerScript(src) {
   });
 }
 
+/* Images de l'énoncé : `images: 3` → img/<matière>/<id>-1.png … -3.png ; ou une liste de noms de fichiers. */
+function imagesExo(matiereId, exo) {
+  if (!exo.images) return [];
+  const noms = Array.isArray(exo.images)
+    ? exo.images
+    : Array.from({ length: exo.images }, (_, k) => `${exo.id}-${k + 1}.png`);
+  return noms.map(n => `img/${matiereId}/${n}`);
+}
+
 /* ---------- Page d'accueil ---------- */
 function renderAccueil() {
   const nav = document.getElementById("matieres");
@@ -129,12 +138,27 @@ async function renderMatiere() {
           labelFait
         ),
         el("div", { class: "exercice__corps" },
+          exo.source ? el("p", { class: "exercice__source" }, "📌 " + exo.source) : null,
           el("div", { class: "enonce", html: exo.enonce || "" }),
-          exo.correction
+          imagesExo(matiere.id, exo).length
+            ? el("div", { class: "enonce-images" },
+                ...imagesExo(matiere.id, exo).map((src, k) =>
+                  el("a", { href: src, target: "_blank", title: "Agrandir" },
+                    el("img", { src, loading: "lazy", alt: `${exo.titre} — énoncé, partie ${k + 1}` }))))
+            : null,
+          exo.sujet
+            ? el("div", { class: "liens" },
+                el("a", { class: "lien lien--sujet", href: exo.sujet, target: "_blank", rel: "noopener" }, "📄 Sujet original (PDF)"))
+            : null,
+          (exo.correction || exo.corrige)
             ? el("details", { class: "correction" },
                 el("summary", {}, "Voir la correction"),
-                el("div", { class: "correction__corps", html: exo.correction }))
-            : null
+                el("div", { class: "correction__corps" },
+                  exo.correction ? el("div", { html: exo.correction }) : null,
+                  exo.corrige ? el("div", { class: "liens" },
+                    el("a", { class: "lien lien--corrige", href: exo.corrige, target: "_blank", rel: "noopener" }, "✅ Corrigé complet détaillé")) : null))
+            : null,
+          exo.credits ? el("p", { class: "exercice__credits" }, exo.credits) : null
         )
       );
       liste.append(exoEl);

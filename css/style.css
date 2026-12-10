@@ -156,3 +156,22 @@ details > summary::-webkit-details-marker { display: none; }
 
 .chapitre__desc { margin: 0 0 .4rem; color: var(--doux); font-size: .9rem; }
 .chapitre__compteur--vide { font-weight: 500; font-style: italic; }
+
+.exercice__source { margin: .6rem 0 0; font-size: .85rem; font-weight: 600; color: var(--accent); }
+.liens { display: flex; flex-wrap: wrap; gap: .5rem; margin: .6rem 0; }
+.lien {
+  display: inline-block; padding: .4rem .8rem; border-radius: 8px;
+  font-size: .9rem; font-weight: 600; text-decoration: none;
+  border: 1px solid var(--bord); background: var(--carte); color: var(--texte);
+}
+.lien:hover { border-color: var(--accent); color: var(--accent); }
+.lien--corrige:hover { border-color: var(--ok); color: var(--ok); }
+.exercice__credits { margin: .6rem 0 0; font-size: .78rem; color: var(--doux); }
+
+.enonce-images { display: flex; flex-direction: column; gap: .6rem; margin: .8rem 0; }
+.enonce-images a { display: block; }
+.enonce-images img {
+  display: block; width: 100%; max-width: 820px; height: auto;
+  background: #fff; border: 1px solid var(--bord); border-radius: 8px;
+}
+.correction__corps .liens { margin-top: .8rem; }
