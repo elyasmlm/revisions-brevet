@@ -153,3 +153,6 @@ details > summary::-webkit-details-marker { display: none; }
   .exercice__num { display: none; }
   .chapitre > summary { font-size: 1rem; }
 }
+
+.chapitre__desc { margin: 0 0 .4rem; color: var(--doux); font-size: .9rem; }
+.chapitre__compteur--vide { font-weight: 500; font-style: italic; }

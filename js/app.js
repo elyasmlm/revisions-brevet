@@ -89,11 +89,13 @@ async function renderMatiere() {
     for (const bloc of conteneur.querySelectorAll(".chapitre")) {
       const cases = bloc.querySelectorAll(".exercice__fait input");
       const coches = [...cases].filter(c => c.checked).length;
-      bloc.querySelector(".chapitre__compteur").textContent = `${coches}/${cases.length}`;
+      const compteur = bloc.querySelector(".chapitre__compteur");
+      compteur.textContent = cases.length ? `${coches}/${cases.length}` : "à venir";
+      compteur.classList.toggle("chapitre__compteur--vide", !cases.length);
       bloc.classList.toggle("chapitre--termine", cases.length > 0 && coches === cases.length);
       total += cases.length; fait += coches;
     }
-    document.getElementById("progression").hidden = false;
+    document.getElementById("progression").hidden = total === 0;
     document.getElementById("barre").style.width = total ? `${(fait / total) * 100}%` : "0";
     document.getElementById("progression-texte").textContent = `${fait} / ${total} exercices faits`;
   };
@@ -102,6 +104,7 @@ async function renderMatiere() {
     const exos = chap.exercices || [];
     const liste = el("div", { class: "exercices" });
 
+    if (chap.description) liste.append(el("p", { class: "chapitre__desc" }, chap.description));
     if (!exos.length) liste.append(el("p", { class: "vide" }, "Exercices à venir."));
 
     exos.forEach((exo, i) => {
