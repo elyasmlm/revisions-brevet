@@ -1,0 +1,3 @@
+# Site personnel de révisions : aucun robot n'est invité à l'explorer ni à l'indexer.
+User-agent: *
+Disallow: /
