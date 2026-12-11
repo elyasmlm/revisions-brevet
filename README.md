@@ -8,12 +8,26 @@ Hébergé sur GitHub Pages.
 ```
 index.html          Page d'accueil (un bouton par matière)
 matiere.html        Page d'une matière : matiere.html?m=<id>
+examen.html         Mode examen : examen.html?m=<id>
+js/auth.js          Code d'accès (empreinte uniquement)
+tools/              Outil pour changer le code d'accès
+img/<matière>/      Énoncés des exercices en image
 css/style.css       Styles (clair / sombre automatique, responsive)
 js/app.js           Affichage des pages + progression (localStorage)
 data/matieres.js    Liste des matières
 data/<id>.js        Chapitres et exercices d'une matière
 .nojekyll           Désactive Jekyll sur GitHub Pages
 ```
+
+## Fonctionnalités
+
+- **Réussi / À revoir** : après avoir lu la correction d'un exercice, on indique s'il est réussi ou à revoir (enregistré dans le navigateur).
+- **Accueil** : liste des exercices « à revoir », regroupés par matière et par chapitre, avec les notions à retravailler (la description du chapitre).
+- **Mode examen** (`examen.html?m=<matière>`) : exercices tirés au hasard, chrono masquable, corrections cachées jusqu'à la fin.
+  Durée et règles de tirage : champ `examen` de chaque matière dans `data/matieres.js`.
+- **Code d'accès** : seule l'empreinte PBKDF2-SHA-256 (avec sel) du code est stockée dans `js/auth.js`, jamais le code.
+  Pour le changer : `node tools/changer-code.js`, puis recopier les valeurs affichées dans `js/auth.js`.
+  ⚠️ Sur un site statique, ce verrou bloque l'accès aux pages mais pas aux fichiers (images, données) si on connaît leur adresse.
 
 ## Ajouter / modifier du contenu
 

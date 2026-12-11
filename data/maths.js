@@ -138,6 +138,39 @@ window.CHAPITRES = [
           <li>a. cos(CGB) = 10/20 = 0,5 → <strong>CGB = 60°</strong>. b. AGB = 2 × 60 = <strong>120°</strong>.</li>
           <li>3 × 120° = 360° → les trois pièces peuvent former un disque complet.</li>
         </ol>`
+      }),
+      ex({
+        id: "polynesie-2022-09-ex2",
+        images: 1,
+        titre: "Le poteau, le câble et les deux araignées",
+        niveau: 2,
+        source: "Brevet Polynésie, septembre 2022 — Exercice 2",
+        enonce: `<p>Longueur d'un câble avec Pythagore, angle avec le cosinus, vitesse et durée, puis Thalès pour comparer deux trajets.</p>`,
+        sujet: A + "Brevet_Polynesie_sept_2022_DV-2.pdf#page=2",
+        corrige: A + "Corrige_brevet_Polynesie_sept_2022_DV-2.pdf",
+        correction: `<ol><li>Pythagore dans ABC rectangle en B : AC² = 3,9² + 5,2² = 42,25 → <strong>AC = 6,5 m</strong>.</li><li>cos(ACB) = 5,2/6,5 = 0,8 → <strong>ACB ≈ 37°</strong>.</li><li>t = 6,5 ÷ 0,2 = <strong>32,5 s</strong>.</li><li>Thalès ((FH) // (CB)) : FH = <strong>3,2 m</strong> et AH = <strong>2,4 m</strong>.</li><li>2<sup>e</sup> araignée : 4,9 m ÷ 0,2 = 24,5 s + 3,2 ÷ 0,8 = 4 s → <strong>28,5 s</strong> : c'est elle qui arrive la première.</li></ol>`
+      }),
+      ex({
+        id: "caledonie-2022-12-ex4",
+        images: 1,
+        titre: "Construction et réciproque de Pythagore",
+        niveau: 1,
+        source: "Brevet Nouvelle-Calédonie, décembre 2022 — Exercice 4",
+        enonce: `<p>Construire un triangle, prouver qu'il est rectangle, calculer un angle, puis utiliser Thalès pour une longueur.</p>`,
+        sujet: A + "Brevet_Caledonie_13_12_2022_DV-2.pdf#page=2",
+        corrige: A + "Corrige_Brevet_Caledonie_13_12_2022_DV-2.pdf",
+        correction: `<ol><li>Construction (voir le corrigé).</li><li>MB² = 56,25 et MW² + WB² = 36 + 20,25 = 56,25 → MWB <strong>rectangle en W</strong> (réciproque de Pythagore).</li><li>cos(BMW) = 6/7,5 = 0,8 → <strong>BMW ≈ 37°</strong>.</li><li>Thalès : WE/6 = 3/4,5 → <strong>WE = 4 cm</strong>.</li><li>WT = 10 − 6 = 4 → <strong>TE = 8 cm</strong>.</li></ol>`
+      }),
+      ex({
+        id: "caledonie-2021-12-ex3",
+        images: 2,
+        titre: "Les vitres et l'adhésif anti-cyclone",
+        niveau: 1,
+        source: "Brevet Nouvelle-Calédonie, décembre 2021 — Exercice 3",
+        enonce: `<p>Calculer la diagonale d'un rectangle avec Pythagore, puis un problème de quantité d'adhésif.</p>`,
+        sujet: A + "Brevet_Caledonie_7_12_2021_DV.pdf#page=1",
+        corrige: A + "Corrige_brevet_Caledonie_dec_2021_DV.pdf",
+        correction: `<ol><li>Pythagore : BI² = 210² + 155² = 68 125 → <strong>BI ≈ 261 cm</strong>.</li><li>Deux diagonales par vitre : 2 × 261 = 522 cm = <strong>5,22 m</strong>.</li><li>15 vitres : 15 × 5,22 = 78,3 m &gt; 7 × 10 = 70 m → <strong>pas assez</strong> d'adhésif (il manque un rouleau).</li></ol>`
       })
     ]
   },
@@ -242,6 +275,50 @@ window.CHAPITRES = [
           <li>Société B : 60 + 2 × 15 = <strong>90 €</strong> pour 2 h ; fonction affine x ↦ 15x + 60.</li>
           <li>Comparaison graphique des deux tarifs : voir le corrigé complet.</li>
         </ol>`
+      }),
+      ex({
+        id: "polynesie-2022-09-ex4",
+        images: 1,
+        titre: "Image, antécédent et programme de calcul",
+        niveau: 1,
+        source: "Brevet Polynésie, septembre 2022 — Exercice 4",
+        enonce: `<p>Lire images et antécédents dans un tableau, traduire un programme de calcul en fonction, calculer des images, associer des courbes aux fonctions.</p>`,
+        sujet: A + "Brevet_Polynesie_sept_2022_DV-2.pdf#page=5",
+        corrige: A + "Corrige_brevet_Polynesie_sept_2022_DV-2.pdf",
+        correction: `<ol><li>f(3) = <strong>−5</strong> ; −2 a pour image 5 ; un antécédent de 1 est <strong>0</strong>.</li><li>Avec 1 → 4 ; avec −2 → 1 ; <strong>g(x) = (x + 1)²</strong>.</li><li>h(3) = 2 × 9 − 3 = <strong>15</strong> ; h(−4) = 2 × 16 − 3 = 29.</li><li>Association courbes/fonctions : voir le corrigé complet.</li></ol>`
+      }),
+      ex({
+        id: "polynesie-2022-06-ex2",
+        images: 2,
+        titre: "Deux tarifs de salle de sport",
+        niveau: 1,
+        source: "Brevet Polynésie, juin 2022 — Exercice 2",
+        enonce: `<p>Reconnaître une situation de proportionnalité sur un graphique, lire image et antécédent, comparer deux tarifs, trouver l'expression d'une fonction linéaire.</p>`,
+        sujet: A + "brevet_polynesie_23_juin_2022_dv.pdf#page=1",
+        corrige: A + "Corrige_Brevet_Polynesie_juin_2022_Patazzi-2.pdf",
+        correction: `<ol><li>(d1) passe par l'origine → prix <strong>proportionnel</strong>.</li><li>f(5) = <strong>25</strong> ; l'antécédent de 10 par g est <strong>1</strong>.</li><li>Moins de 3 h → tarif liberté ; 3 h → égalité ; plus de 3 h → tarif abonné.</li><li>f(x) = 5x, donc 15 h coûtent <strong>75 €</strong>.</li></ol>`
+      }),
+      ex({
+        id: "etrangers-2021-06-ex5",
+        images: 2,
+        titre: "Trois formules de forfait de ski",
+        niveau: 2,
+        source: "Brevet Centres étrangers, juin 2021 — Exercice 5",
+        enonce: `<p>Exprimer trois formules par des fonctions (linéaire, affine, constante), résoudre une équation, lire un graphique pour un budget donné.</p>`,
+        sujet: A + "brevet_centres_etrangers_g1_2021_fk.pdf#page=3",
+        corrige: A + "corrige_etranger_juin_2021_dv.pdf",
+        correction: `<ol><li>f(x) = 90 + 18,5x (B) ; g(x) = 448,5 (C) ; h(x) = 36,5x (A) — seule <strong>h</strong> est proportionnelle.</li><li>36,5x = 90 + 18,5x ⇔ 18x = 90 ⇔ <strong>x = 5</strong> jours (182,50 € dans les deux cas).</li><li>(d1) → g, (d2) → h, (d3) → f.</li><li>Budget 320 € : formule A → 8 jours ; formule B → <strong>12 jours</strong>.</li></ol>`
+      }),
+      ex({
+        id: "polynesie-2021-06-ex5",
+        images: 2,
+        titre: "Les tours Eiffel miniatures",
+        niveau: 2,
+        source: "Brevet Polynésie, juin 2021 — Exercice 5",
+        enonce: `<p>Lire deux graphiques de prix, reconnaître une fonction linéaire, trouver son expression, comparer des fournisseurs et résoudre une équation.</p>`,
+        sujet: A + "brevet_polynesie_25_06_2021_dv.pdf#page=3",
+        corrige: A + "Corrige_brevet_Polynesie_juin_2021_DV-2.pdf",
+        correction: `<ol><li>200 tours chez A coûtent <strong>500 €</strong> ; 1 300 € chez B → <strong>600 tours</strong>.</li><li>A : droite passant par l'origine → proportionnel ; B : non.</li><li>f(x) = <strong>2,5x</strong> ; f(1 000) = 2 500 €.</li><li>Fournisseur C et équation 2,5x = 150 + 2x : voir le corrigé complet.</li></ol>`
       })
     ]
   },
@@ -409,6 +486,61 @@ window.CHAPITRES = [
           <li>Thalès : 2,7/5,2 = AN/8,5 → AN ≈ 4,4 cm → l'élève <strong>a tort</strong>.</li>
           <li>Aire(AHC) ≈ 4,8 × 7 ÷ 2 ≈ <strong>16,8 cm²</strong>.</li>
         </ol>`
+      }),
+      ex({
+        id: "asie-2022-06-ex2",
+        images: 1,
+        titre: "Thalès, Pythagore et homothétie",
+        niveau: 2,
+        source: "Brevet Asie, juin 2022 — Exercice 2",
+        enonce: `<p>Calculer une longueur avec Thalès, vérifier qu'un triangle est rectangle, identifier une homothétie et étudier l'effet sur les aires.</p>`,
+        sujet: A + "brevet_asie_juin_2022_fk.pdf#page=2",
+        corrige: A + "corrige_brevet_asie_2022_a_batazzi.pdf",
+        correction: `<ol><li>Thalès : 9/6 = 7,2/EC → <strong>EC = 4,8 cm</strong>.</li><li>3,6² + 4,8² = 36 = 6² → ECD <strong>rectangle en E</strong>.</li><li>C'est une <strong>homothétie</strong> (centre E, rapport −1,5).</li><li>Faux : les aires sont multipliées par 1,5² = 2,25, pas par 1,5.</li></ol>`
+      }),
+      ex({
+        id: "metro-2022-06-ex1",
+        images: 1,
+        titre: "La largeur de la rivière",
+        niveau: 1,
+        source: "Brevet Métropole, juin 2022 — Exercice 1",
+        enonce: `<p>Prouver que deux droites sont parallèles, appliquer Thalès en nombre de pas, puis Pythagore et un calcul de vitesse.</p>`,
+        sujet: A + "Brevet_metro_juin_2022_DV.pdf#page=1",
+        corrige: A + "corrige_brevet_metropole_30_06_2022_cp-2.pdf",
+        correction: `<ol><li>(AC) et (BD) sont perpendiculaires à (AB) → parallèles.</li><li>Thalès : 20/5 = AC/1 → <strong>AC = 4 pas</strong>.</li><li>AC = 2,6 m, AE = 13 m ; Pythagore : CE² = 175,76 → <strong>CE ≈ 13,3 m</strong>.</li><li>v = 13,3 ÷ 5 = 2,66 m/s ≈ 9,6 km/h &lt; 10 km/h → <strong>vrai</strong>.</li></ol>`
+      }),
+      ex({
+        id: "etrangers-2022-06-ex3",
+        images: 1,
+        titre: "Réciproque de Thalès",
+        niveau: 2,
+        source: "Brevet Centres étrangers, juin 2022 — Exercice 3",
+        enonce: `<p>Calculer une longueur avec le cosinus, prouver que deux droites sont parallèles (réciproque de Thalès), en déduire une perpendicularité, calculer une aire.</p>`,
+        sujet: A + "brevet_centres_etrangers_14_06_2022_dv.pdf#page=2",
+        corrige: A + "corrige_brevet_centres_etrangers_14_06_2022_fh_2.pdf",
+        correction: `<ol><li>cos 60° = AB/8 = 1/2 → <strong>AB = 4 cm</strong>.</li><li>AC/AB = 8/4 = 2 et AE/AD = 19,2/9,6 = 2 → (BC) // (DE) (<strong>réciproque de Thalès</strong>).</li><li>(DB) ⊥ (BC) et (BC) // (DE) → (DB) ⊥ (DE).</li><li>Pythagore : DE² = 276,48 ; aire = DE × AD ÷ 2 ≈ <strong>80 cm²</strong>.</li></ol>`
+      }),
+      ex({
+        id: "caledonie-2021-12-ex8",
+        images: 2,
+        titre: "Le phare Amédée et la balise",
+        niveau: 2,
+        source: "Brevet Nouvelle-Calédonie, décembre 2021 — Exercice 8",
+        enonce: `<p>Utiliser Thalès pour calculer la hauteur d'une balise, puis des angles et un programme Scratch.</p>`,
+        sujet: A + "Brevet_Caledonie_7_12_2021_DV.pdf#page=4",
+        corrige: A + "Corrige_brevet_Caledonie_dec_2021_DV.pdf",
+        correction: `<ol><li>OH = 151 + 260 = <strong>411 m</strong>.</li><li>Thalès : AB/56 = 151/411 → <strong>AB ≈ 20,6 m</strong>.</li><li>Angle a = 180 − 72 = <strong>108°</strong>.</li><li>Scripts Scratch (tourner de 144°) : voir le corrigé complet.</li></ol>`
+      }),
+      ex({
+        id: "amnord-2022-06-ex1",
+        images: 1,
+        titre: "Pythagore, Thalès et homothétie",
+        niveau: 2,
+        source: "Brevet Amérique du Nord, juin 2022 — Exercice 1",
+        enonce: `<p>Pythagore pour une longueur, Thalès pour une autre, angle avec le cosinus, identifier une homothétie et l'effet d'un agrandissement sur les aires.</p>`,
+        sujet: A + "Brevet_Amerique_Nord_juin_2022_DV_FK-3.pdf#page=1",
+        corrige: A + "Corrige_Brevet_Amerique_Nord_juin_2022_FK.pdf",
+        correction: `<ol><li>Pythagore : HS² = 13² − 5² = 144 → <strong>HS = 12 cm</strong>.</li><li>(HS) // (TA) ; Thalès : 5/7 = 12/AT → <strong>AT = 16,8 cm</strong>.</li><li>cos(HMS) = 5/13 → <strong>HMS ≈ 67°</strong>.</li><li>C'est une <strong>homothétie</strong> (centre M, rapport −7/5).</li><li>Faux : l'aire est multipliée par 1,4² = 1,96.</li></ol>`
       })
     ]
   }
